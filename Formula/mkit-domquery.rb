@@ -9,7 +9,7 @@ class MkitDomquery < Formula
   depends_on "python@3"
 
   def install
-    prefix.install "domquery.zsh", "domquery_linux.bash", "domq-aliases.sh", "domq_engine.py", "install.sh", "README.md", "LICENSE"
+    prefix.install "domquery.zsh", "domquery.bash", "domquery_linux.bash", "install.sh", "VERSION", "README.md", "LICENSE"
     (bin/"domquery-setup").write <<~EOS
       #!/usr/bin/env bash
       exec bash "#{prefix}/install.sh" "$@"
