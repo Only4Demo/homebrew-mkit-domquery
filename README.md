@@ -3,7 +3,7 @@
 **🤖 Transparenzhinweis gemäß EU AI Act (Verordnung (EU) 2024/1689, Art. 50):**  
 Dieses Repository und die zugehörige Homebrew-Formula wurden unter Einsatz von Künstlicher Intelligenz (**AI GENERATED**) erstellt und gepflegt. **Verwende Code mit Vorsicht.**
 
-Offizielles Homebrew-Tap-Repository für **[MKIT-DomQuery](https://github.com/Only4Demo/MKIT-DomQuery)** ([DomQuery.de](https://domquery.de)) – das modulare CLI-Toolkit mit **33 Befehlen** zur Domain-Verfügbarkeitsprüfung (RDAP/WHOIS), DNS/SSL-Audits, Markenrecherche (DPMA/EUIPO/WIPO) und Pitch-Exposés.
+Offizielles Homebrew-Tap-Repository für **[MKIT-DomQuery](https://github.com/Only4Demo/MKIT-DomQuery)** ([DomQuery.de](https://domquery.de)) – das modulare CLI-Toolkit mit **34 Befehlen** zur Domain-Verfügbarkeitsprüfung (RDAP/WHOIS), DNS/SSL-Audits, Markenrecherche (DPMA/EUIPO/WIPO) und Pitch-Exposés.
 
 ---
 
@@ -13,7 +13,7 @@ Offizielles Homebrew-Tap-Repository für **[MKIT-DomQuery](https://github.com/On
 2. **Tap einbinden, installieren & einrichten:** Kopiere den folgenden Befehl in das geöffnete Terminal-Fenster und drücke **`Enter`**:
 
 ```bash
-brew tap Only4Demo/mkit-domquery && brew install mkit-domquery && domquery-setup
+brew tap Only4Demo/mkit-domquery && brew trust only4demo/mkit-domquery && brew install mkit-domquery && domquery-setup
 ```
 
 3. **Shell einmalig neu laden:** Gib anschließend im Terminal ein (oder öffne ein neues Terminal-Fenster):
@@ -41,6 +41,6 @@ source ~/.zshrc
 
 ## 🔗 Weiterführende Links
 
-* **Hauptprojekt & vollständige 33-Befehle-Übersicht:** [https://github.com/Only4Demo/MKIT-DomQuery](https://github.com/Only4Demo/MKIT-DomQuery)
+* **Hauptprojekt & vollständige 34-Befehle-Übersicht:** [https://github.com/Only4Demo/MKIT-DomQuery](https://github.com/Only4Demo/MKIT-DomQuery)
 * **Website & Live-Befehls-Konfigurator:** [https://domquery.de](https://domquery.de)
 * **Lizenz:** MIT-Lizenz (siehe Haupt-Repository)
